@@ -9,9 +9,11 @@ I've added in some extra tools to make this smoother
 # load cemac modules
 . /nobackup/cemac/cemac.sh
 # Note default svn does not work
+module switch intel gnu/8.3.0
+module load fftw netcdf hdf5 fcm
 module load svn 
 module load rose
 module load mosrs
-mosrs-setup-gpg-agent
+. mosrs-setup-gpg-agent
 ```
 
