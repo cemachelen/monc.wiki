@@ -3,12 +3,15 @@
 
 # Additions to docs 
 
+I've added in some extra tools to make this smoother
+
 ```bash
 # load cemac modules
 . /nobackup/cemac/cemac.sh
-module load svn
-export PATH=/nobackup/cemac/mosrs:$PATH
+# Note default svn does not work
+module load svn 
+module load rose
+module load mosrs
 mosrs-setup-gpg-agent
 ```
 
-**I Need to modify permissions of /nobackup/cemac/mosrs**
