@@ -17,3 +17,28 @@ module load mosrs
 . mosrs-setup-gpg-agent
 ```
 
+now can run fcm make command from docs
+
+# QuickStart
+
+Once monc built the submission script `utils/arc/submonc.sge`
+
+`qsub submonc.sge` will run the staka expermiment
+
+there's a whole host of test experiments `testcases`
+
+* course_examples
+ * bomex
+* drybl
+* ideal_squall
+* kidtestcase 
+* radiative_convective_equilibrium 
+* shallow_convection
+* stable
+* stratus
+* tank_experiments
+* transition
+
+
+
+
