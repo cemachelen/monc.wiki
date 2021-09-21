@@ -7,7 +7,7 @@
 | -------------- |  --- | --  | --- |
 | bomex_casim.mcf | N | Allocation would exceed memory limit | inc to 4G
 | casim_testing-Cu-4-0.mcf | N | In the configuration you must provide a group for component kid_testcase which has a timestep callback |
-| fire_sc_casim_aerosol.mcf | N | Allocation would exceed memory limit | inc 24 cores 8G mem
+| fire_sc_casim_aerosol.mcf | N | Allocation would exceed memory limit **NEW** An error occurred in MPI_Waitall | inc 24 cores 8G mem and ulimit -c unlimited
 | fire_sc_casim.mcf | N | Segmentation fault  | inc to 4G 8 cores
 | fire_sc.mcf | Y | |
 
@@ -36,6 +36,8 @@
 
 ## transition
 
+READ_SPECTRUM errors
+
 ## drybl    
 
 error : `    Fortran runtime error: Attempting to allocate already allocated variable 'halo_swap_neighbours'`
@@ -52,6 +54,14 @@ error : `    Fortran runtime error: Attempting to allocate already allocated var
 | kidtestcase-squall| N | ` In the configuration you must provide a group for component kid_testcase which has a timestep callback`
 
 ## radiative_convective_equilibrium 
+
+| experiment mcf | works out the box | type of error |
+| -------------- |  --- | --  |
+| RCE_casim | Y |  | 
+| RCE_casim_noice | N | `[ERROR] Can not find integer entry with key '1'`
+| RCE_casim_socrates | N | `READ_SPECTRUM`
+| RCE_nocasim | Y |
+
 
 ## stable     
 
