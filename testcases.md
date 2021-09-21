@@ -26,12 +26,14 @@
 
 
 ## stratus      
-  
+ 
+READ_SPECTRUM error fixed
+
 | experiment mcf | works out the box | type of error |
 | -------------- | ---   |  --- |
-| mbl_sc | N|  | READ_SPECTRUM
-| mbl_sc_casim  | N  | READ_SPECTRUM
-| mbl_sc_diurnal | N  | READ_SPECTRUM
+| mbl_sc | N|  | [ERROR] Socrates error:
+| mbl_sc_casim  | N  | 
+| mbl_sc_diurnal | N  | 
 
 
 ## transition
