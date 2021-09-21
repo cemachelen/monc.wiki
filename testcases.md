@@ -63,7 +63,12 @@ error : `    Fortran runtime error: Attempting to allocate already allocated var
 | RCE_nocasim | Y |
 
 
-## stable     
+## stable   
+  
+| experiment mcf | works out the box | type of error |
+| -------------- |  --- | --  |
+| lanfex_IOP1_casim| Y |  | 
+| Fog_Porson2011 | N | READ SPECTRUM
 
 ## tank_experiments
   
