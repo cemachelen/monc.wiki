@@ -5,10 +5,10 @@
 
 | experiment mcf | works out the box | type of error | Fix |
 | -------------- |  --- | --  | --- |
-| bomex_casim.mcf | N | Allocation would exceed memory limit |
+| bomex_casim.mcf | N | Allocation would exceed memory limit | inc to 4G
 | casim_testing-Cu-4-0.mcf | N | In the configuration you must provide a group for component kid_testcase which has a timestep callback |
-| fire_sc_casim_aerosol.mcf | N | Allocation would exceed memory limit |
-| fire_sc_casim.mcf | N | Segmentation fault  |
+| fire_sc_casim_aerosol.mcf | N | Allocation would exceed memory limit | inc 24 cores 8G mem
+| fire_sc_casim.mcf | N | Segmentation fault  | inc to 4G 8 cores
 | fire_sc.mcf | Y | |
 
 ## ideal_squall  
