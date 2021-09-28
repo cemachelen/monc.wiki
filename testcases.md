@@ -3,13 +3,13 @@
 
 ## course_examples
 
-| experiment mcf | works out the box | type of error | Fix |
-| -------------- |  --- | --  | --- |
-| bomex_casim.mcf | N | Allocation would exceed memory limit | inc to 4G
+| experiment mcf | works out the box | type of error | Fix | works now
+| -------------- |  --- | --  | --- | --- | 
+| bomex_casim.mcf | N | Allocation would exceed memory limit | inc to 4G | Y
 | casim_testing-Cu-4-0.mcf | N | In the configuration you must provide a group for component kid_testcase which has a timestep callback |
-| fire_sc_casim_aerosol.mcf | N | Allocation would exceed memory limit **NEW** An error occurred in MPI_Waitall | inc 24 cores 8G mem and ulimit -c unlimited
-| fire_sc_casim.mcf | N | Segmentation fault  | inc to 4G 8 cores
-| fire_sc.mcf | Y | |
+| fire_sc_casim_aerosol.mcf | N | Allocation would exceed memory limit **NEW** An error occurred in MPI_Waitall | inc 24 cores 8G mem and  ulimit -c unlimited
+| fire_sc_casim.mcf | N | Segmentation fault  | inc to 4G 8 cores | Y
+| fire_sc.mcf | Y | | | Y
 
 ## ideal_squall  
 
@@ -17,11 +17,11 @@
 
 ## shallow_convection
 
-| experiment mcf | works out the box | type of error |
-| -------------- | ---   |  --- |
-| bomex_casim.mcf | Y |  |
-| bomex_casim_socrates  | N  | READ_SPECTRUM
-| bomex | Y |
+| experiment mcf | works out the box | type of error | Fix | works now
+| -------------- | ---   |  --- | --- | --- |
+| bomex_casim.mcf | Y |  | | Y
+| bomex_casim_socrates  | N  | READ_SPECTRUM | add spectrum file | Y
+| bomex | Y | | | Y
 | parcon | N |`[ERROR] Can not find IO configuration key 'diagnostic_file' in the options database`
 
 
@@ -29,11 +29,11 @@
  
 READ_SPECTRUM error fixed
 
-| experiment mcf | works out the box | type of error |
-| -------------- | ---   |  --- |
-| mbl_sc | N|  | [ERROR] Socrates error:
-| mbl_sc_casim  | N  | 
-| mbl_sc_diurnal | N  | 
+| experiment mcf | works out the box | type of error |  Fix | works now
+| -------------- | ---   |  --- | --- | --- |
+| mbl_sc | N |  [ERROR] Socrates error: | correct spectrum file | Y
+| mbl_sc_casim  | N  |  [ERROR] Socrates error: | correct spectrum file |  Y
+| mbl_sc_diurnal | N  |  [ERROR] Socrates error: | correct spectrum file | Y
 
 
 ## transition
