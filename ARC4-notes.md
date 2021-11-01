@@ -41,6 +41,6 @@ there's a whole host of test experiments `testcases`
 
 # Spectra required for Socrates Run
 
-I have downloaded the Socrates Source code and placed in /nobackup/cemac/socrates_1504/data/spectra/ga7
+I have downloaded the Socrates Source code and placed in /nobackup/cemac/socrates_1706/data/spectra/ga7
 
 Any mcf files for socrates must reference that path rather than the old /projects path
